@@ -15,7 +15,7 @@ function bubbleSort(arr) {
                 arr[j + 1] = tmp;
             }
         }
-        if (swapped === false) {
+        if (!swapped) {
             break;
         }
         swapped = false;
